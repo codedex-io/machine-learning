@@ -1,6 +1,6 @@
 <div align="center">
   <br>
-  <h1>Machine Learning</h1>
+  <h1>Machine Learning 🤖</h1>
   <strong>GitHub repo with beginner-friendly problems for Machine Learning</strong>
 </div>
 <br>
