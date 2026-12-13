@@ -15,7 +15,8 @@ Welcome to the Machine Learning GitHub repo! We are super excited to have you. H
 
 - [`welcome_to_machine_learning.ipynb`](https://github.com/codedex-io/machine-learning/blob/main/1-intro-to-machine-learning/01_welcome_to_machine_learning.ipynb)
 - [`supervised_regression.ipynb`](https://github.com/codedex-io/machine-learning/blob/main/1-intro-to-machine-learning/02_supervised_regression.ipynb)
-- [`notifications.ipynb`](https://github.com/codedex-io/numpy/blob/main/1-dear-data/03_notifications.ipynb)
+- [`supervised_classification.ipynb`](https://github.com/codedex-io/machine-learning/blob/main/1-intro-to-machine-learning/03_supervised_classification.ipynb)
+- [`supervised_classification.ipynb`](https://github.com/codedex-io/machine-learning/blob/main/1-intro-to-machine-learning/03_supervised_classification.ipynb)
 
 [comment]: <> (<img src="https://raw.githubusercontent.com/codedex-io/python-101/main/assets/badge_equal.png" height="21" style="vertical-align: middle">)
 
