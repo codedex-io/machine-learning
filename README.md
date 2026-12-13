@@ -11,14 +11,11 @@ Welcome to the Machine Learning GitHub repo! We are super excited to have you. H
 
 [comment]: <> (<img src="https://raw.githubusercontent.com/codedex-io/python-101/main/assets/badge_earth.png" height="20" style="vertical-align: middle">)
 
-## Dear Data
+## Intro to Machine Learning
 
-- [`the_notebook.ipynb`](https://github.com/codedex-io/numpy/blob/main/1-dear-data/01_the_notebook.ipynb)
+- [`welcome_to_machine_learning.ipynb`]([https://github.com/codedex-io/numpy/blob/main/1-dear-data/01_the_notebook.ipynb](https://github.com/codedex-io/machine-learning/blob/main/1-intro-to-machine-learning/01_welcome_to_machine_learning.ipynb)
 - [`import.ipynb`](https://github.com/codedex-io/numpy/blob/main/1-dear-data/02_import.ipynb)
 - [`notifications.ipynb`](https://github.com/codedex-io/numpy/blob/main/1-dear-data/03_notifications.ipynb)
-- [`population.ipynb`](https://github.com/codedex-io/numpy/blob/main/1-dear-data/04_population.ipynb)
-- [`bad_eggs.ipynb`](https://github.com/codedex-io/numpy/blob/main/1-dear-data/05_bad_eggs.ipynb)
-- [`dear_data.ipynb`](https://github.com/codedex-io/numpy/blob/main/1-dear-data/06_dear_data.ipynb)
 
 [comment]: <> (<img src="https://raw.githubusercontent.com/codedex-io/python-101/main/assets/badge_equal.png" height="21" style="vertical-align: middle">)
 
