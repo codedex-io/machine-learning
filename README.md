@@ -13,7 +13,7 @@ Welcome to the Machine Learning GitHub repo! We are super excited to have you. H
 
 ## Intro to Machine Learning
 
-- [`welcome_to_machine_learning.ipynb`](https://github.com/codedex-io/numpy/blob/main/1-dear-data/01_the_notebook.ipynb](https://github.com/codedex-io/machine-learning/blob/main/1-intro-to-machine-learning/01_welcome_to_machine_learning.ipynb)
+- [`welcome_to_machine_learning.ipynb`](https://github.com/codedex-io/machine-learning/blob/main/1-intro-to-machine-learning/01_welcome_to_machine_learning.ipynb)
 - [`import.ipynb`](https://github.com/codedex-io/numpy/blob/main/1-dear-data/02_import.ipynb)
 - [`notifications.ipynb`](https://github.com/codedex-io/numpy/blob/main/1-dear-data/03_notifications.ipynb)
 
